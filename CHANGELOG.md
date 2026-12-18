@@ -32,8 +32,8 @@
 
 | 附件 | 大小 | SHA-256 |
 | --- | --- | --- |
-| `洛琪希桌宠-发行版-2.4.0-安装版.exe` | 167,169,132 B（约 159.4 MB） | `5d0c67ca3e486dc256a93d5ef9368f2e298f91bf14825c0cb83bfe95bc2cfc2a` |
-| `洛琪希桌宠-发行版-2.4.0-免安装版.exe` | 150,564,424 B（约 143.6 MB） | `969e0e8577d12fc7f897ebed0258d58fb4ec498a4f97c36d1cd80dac8c1fc8e0` |
+| `RoxyDesktopPet-2.4.0-Setup-x64.exe`（安装版） | 167,169,132 B（约 159.4 MB） | `5d0c67ca3e486dc256a93d5ef9368f2e298f91bf14825c0cb83bfe95bc2cfc2a` |
+| `RoxyDesktopPet-2.4.0-Portable-x64.exe`（免安装版） | 150,564,424 B（约 143.6 MB） | `969e0e8577d12fc7f897ebed0258d58fb4ec498a4f97c36d1cd80dac8c1fc8e0` |
 
 > 2026-12-19 修正打包说明：2.4.0 首次打包时「精简 web」误删了 4 个仍被 `index.html` 引用的前端脚本（`roxy-camera.js` / `roxy-recognize.js` / `roxy-vision.js` / `roxy-motions.js`），会导致摄像头校准、摄像头心情识别、智能识别（视觉）与表情动作库静默失效。已在修正包中补回并重建 `release-meta.json`、重新打包；修正包实测模块加载正常（`RoxyCamera` / `RoxyRecognize` / `RoxyVision` 均为 object，`ROXY_DECK_MOTIONS` 30 条），安装 / 卸载（952 文件逐一 SHA-256 一致）与重启持久化验证通过，0 运行时异常。请以本页 / Releases 给出的哈希为准。
 
