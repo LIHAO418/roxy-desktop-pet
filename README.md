@@ -10,7 +10,7 @@
 
 </div>
 
-![洛琪希 AI 桌宠 2.4.0 桌面应用版](docs/images/cover.jpg)
+![洛琪希 AI 桌宠 2.4.0 桌面应用版](https://cdn.jsdelivr.net/gh/LIHAO418/roxy-desktop-pet@main/docs/images/cover.jpg)
 
 > **干净出厂，不含任何模型。** 桌面应用版不内置 AI 大模型与语音模型，也不包含、不启动、不探测任何本机后台服务（旧版调试环境的 8000 / 8090 / 8091 / 8092 / 8098 全部已移除）。
 > AI 与语音由你按文末的 [配置教程](#-配置教程ai--tts--agent--摄像头) 自己接入：本地自建（Ollama / llama.cpp / LM Studio 等）可以全程离线，也可以使用自备的在线 API。
@@ -57,17 +57,17 @@
 
 | 明暗主题 · 跟随系统 | 深夜困倦 · 自动哈欠 |
 | --- | --- |
-| ![明亮主题](docs/images/theme-light.jpg) | ![深夜模式](docs/images/night.jpg) |
+| ![明亮主题](https://cdn.jsdelivr.net/gh/LIHAO418/roxy-desktop-pet@main/docs/images/theme-light.jpg) | ![深夜模式](https://cdn.jsdelivr.net/gh/LIHAO418/roxy-desktop-pet@main/docs/images/night.jpg) |
 | 表情与动作 | 洛琪希主题右键菜单 |
-| ![表情与动作](docs/images/expressions.jpg) | ![右键菜单](docs/images/menu.jpg) |
+| ![表情与动作](https://cdn.jsdelivr.net/gh/LIHAO418/roxy-desktop-pet@main/docs/images/expressions.jpg) | ![右键菜单](https://cdn.jsdelivr.net/gh/LIHAO418/roxy-desktop-pet@main/docs/images/menu.jpg) |
 | 语音设置 | Agent 助手 |
-| ![语音设置](docs/images/voice.jpg) | ![Agent 助手](docs/images/agent.jpg) |
+| ![语音设置](https://cdn.jsdelivr.net/gh/LIHAO418/roxy-desktop-pet@main/docs/images/voice.jpg) | ![Agent 助手](https://cdn.jsdelivr.net/gh/LIHAO418/roxy-desktop-pet@main/docs/images/agent.jpg) |
 | 控制中心 · 视觉动效 | 控制中心 · 陪伴专注 |
-| ![控制中心-视觉动效](docs/images/panel-visual.jpg) | ![控制中心-陪伴专注](docs/images/panel-companion.jpg) |
+| ![控制中心-视觉动效](https://cdn.jsdelivr.net/gh/LIHAO418/roxy-desktop-pet@main/docs/images/panel-visual.jpg) | ![控制中心-陪伴专注](https://cdn.jsdelivr.net/gh/LIHAO418/roxy-desktop-pet@main/docs/images/panel-companion.jpg) |
 | 首启协议门 | 接线引导 · AI 大脑 |
-| ![首启协议门](docs/images/consent.jpg) | ![引导-AI](docs/images/guide-ai.jpg) |
+| ![首启协议门](https://cdn.jsdelivr.net/gh/LIHAO418/roxy-desktop-pet@main/docs/images/consent.jpg) | ![引导-AI](https://cdn.jsdelivr.net/gh/LIHAO418/roxy-desktop-pet@main/docs/images/guide-ai.jpg) |
 | 接线引导 · 声音 | 接线引导 · Agent 助手 |
-| ![引导-声音](docs/images/guide-voice.jpg) | ![引导-Agent](docs/images/guide-agent.jpg) |
+| ![引导-声音](https://cdn.jsdelivr.net/gh/LIHAO418/roxy-desktop-pet@main/docs/images/guide-voice.jpg) | ![引导-Agent](https://cdn.jsdelivr.net/gh/LIHAO418/roxy-desktop-pet@main/docs/images/guide-agent.jpg) |
 
 ---
 
