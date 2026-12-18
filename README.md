@@ -21,19 +21,19 @@
 
 ## 📦 下载
 
-前往 **[Releases · v2.4.0](https://github.com/LIHAO418/roxy-desktop-pet/releases/tag/v2.4.0)** 下载（同一页面还有 4K 封面、宣传片素材出处清单）：
+前往 **[Releases · v2.4.0](https://github.com/LIHAO418/roxy-desktop-pet/releases/tag/v2.4.0)** 下载（本仓库 Releases 只提供桌面应用版的两个安装包；因 GitHub 附件名会过滤中文字符，附件采用英文名，对应关系见下表）：
 
 | 附件 | 大小 | 说明 |
 | --- | --- | --- |
-| `洛琪希桌宠-发行版-2.4.0-安装版.exe` | 159.4 MB | NSIS 安装器：可改安装目录，自动创建桌面 / 开始菜单快捷方式；安装后约 451 MB |
-| `洛琪希桌宠-发行版-2.4.0-免安装版.exe` | 143.6 MB | 单文件绿色版，双击即用（首次启动自解压约 18–20 秒） |
+| `RoxyDesktopPet-2.4.0-Setup-x64.exe`（安装版） | 159.4 MB | NSIS 安装器：可改安装目录，自动创建桌面 / 开始菜单快捷方式；安装后约 451 MB |
+| `RoxyDesktopPet-2.4.0-Portable-x64.exe`（免安装版） | 143.6 MB | 单文件绿色版，双击即用（首次启动自解压约 18–20 秒） |
 
 **SHA-256 校验值**
 
 | 安装包 | 字节数 | SHA-256 |
 | --- | --- | --- |
-| `洛琪希桌宠-发行版-2.4.0-安装版.exe` | 167,169,132 | `5d0c67ca3e486dc256a93d5ef9368f2e298f91bf14825c0cb83bfe95bc2cfc2a` |
-| `洛琪希桌宠-发行版-2.4.0-免安装版.exe` | 150,564,424 | `969e0e8577d12fc7f897ebed0258d58fb4ec498a4f97c36d1cd80dac8c1fc8e0` |
+| `RoxyDesktopPet-2.4.0-Setup-x64.exe`（安装版） | 167,169,132 | `5d0c67ca3e486dc256a93d5ef9368f2e298f91bf14825c0cb83bfe95bc2cfc2a` |
+| `RoxyDesktopPet-2.4.0-Portable-x64.exe`（免安装版） | 150,564,424 | `969e0e8577d12fc7f897ebed0258d58fb4ec498a4f97c36d1cd80dac8c1fc8e0` |
 
 - **系统要求**：Windows 10 / 11 x64。无需安装 Python、Node.js 或任何运行库；桌面版自带便携语音运行时（约 29.5 MB）。
 - **未签名提示**：安装包没有代码签名证书，首次运行可能被 Windows SmartScreen 拦截，请点「更多信息 → 仍要运行」。
@@ -179,7 +179,7 @@
 - 本地 / 在线 AI 与 TTS 均为第三方服务，其可用性、计费与合规由你与该服务商负责；AI 输出可能出错或编造，请自行核实。
 - 完整条款：[用户协议](legal/01-用户协议.md) · [免责声明](legal/02-免责声明.md) · [隐私与数据说明](legal/03-隐私与数据说明.md) · [第三方组件与素材声明](legal/04-第三方组件与素材声明.md) · [使用许可](LICENSE)
 
-**宣传片素材署名**：BGM *"Enchanted Journey"* — Kevin MacLeod (incompetech.com)，Licensed under Creative Commons: By Attribution 4.0 License（https://creativecommons.org/licenses/by/4.0/）；片中洛琪希图片均来自网络公开页面（非 AI 生成），逐张出处见 Release 附件《洛琪希桌宠-2.4.0-桌面应用版-宣传片-素材出处清单.md》。
+**宣传片素材署名**：BGM *"Enchanted Journey"* — Kevin MacLeod (incompetech.com)，Licensed under Creative Commons: By Attribution 4.0 License（https://creativecommons.org/licenses/by/4.0/）；片中洛琪希图片均来自网络公开页面（非 AI 生成），未使用 AI 生成角色图。
 
 ---
 
