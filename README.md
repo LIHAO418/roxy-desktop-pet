@@ -10,7 +10,7 @@
 
 </div>
 
-![洛琪希 AI 桌宠 2.5.0 桌面应用版](https://cdn.jsdelivr.net/gh/LIHAO418/roxy-desktop-pet@main/docs/images/cover.jpg)
+![洛琪希 AI 桌宠 2.5.0 桌面应用版](https://cdn.jsdelivr.net/gh/LIHAO418/roxy-desktop-pet@main/docs/images/v250-cover.jpg)
 
 > **干净出厂，不含任何模型。** 桌面应用版不内置 AI 大模型与语音模型，也不包含、不启动、不探测任何本机后台服务（旧版调试环境的 8000 / 8090 / 8091 / 8092 / 8098 全部已移除）。
 > AI 与语音由你按文末的 [配置教程](#-配置教程ai--tts--agent--摄像头) 自己接入：本地自建（Ollama / llama.cpp / LM Studio 等）可以全程离线，也可以使用自备的在线 API。
@@ -53,21 +53,23 @@
 
 ### 界面一瞥
 
-> 以下截图为按发行版 2.4.0 真实界面与文案制作的**虚拟演示界面**（2.4.1 / 2.5.0 的界面变化见下方看点与 [CHANGELOG](CHANGELOG.md)），不含任何个人电脑内容；实际画面可能因系统、分辨率与配置略有差异。
+> 以下截图为按发行版 **2.5.0** 的界面与文案制作的**虚拟演示界面**（自制演示页面，不含任何个人电脑内容；实际画面可能因系统、分辨率与配置略有差异）。
 
-| 明暗主题 · 跟随系统 | 深夜困倦 · 自动哈欠 |
+| 明亮主题 | 深色主题 |
 | --- | --- |
-| ![明亮主题](https://cdn.jsdelivr.net/gh/LIHAO418/roxy-desktop-pet@main/docs/images/theme-light.jpg) | ![深夜模式](https://cdn.jsdelivr.net/gh/LIHAO418/roxy-desktop-pet@main/docs/images/night.jpg) |
-| 表情与动作 | 洛琪希主题右键菜单 |
-| ![表情与动作](https://cdn.jsdelivr.net/gh/LIHAO418/roxy-desktop-pet@main/docs/images/expressions.jpg) | ![右键菜单](https://cdn.jsdelivr.net/gh/LIHAO418/roxy-desktop-pet@main/docs/images/menu.jpg) |
-| 语音设置 | Agent 助手 |
-| ![语音设置](https://cdn.jsdelivr.net/gh/LIHAO418/roxy-desktop-pet@main/docs/images/voice.jpg) | ![Agent 助手](https://cdn.jsdelivr.net/gh/LIHAO418/roxy-desktop-pet@main/docs/images/agent.jpg) |
-| 控制中心 · 视觉动效 | 控制中心 · 陪伴专注 |
-| ![控制中心-视觉动效](https://cdn.jsdelivr.net/gh/LIHAO418/roxy-desktop-pet@main/docs/images/panel-visual.jpg) | ![控制中心-陪伴专注](https://cdn.jsdelivr.net/gh/LIHAO418/roxy-desktop-pet@main/docs/images/panel-companion.jpg) |
+| ![明亮主题](https://cdn.jsdelivr.net/gh/LIHAO418/roxy-desktop-pet@main/docs/images/v250-theme-light.jpg) | ![深色主题](https://cdn.jsdelivr.net/gh/LIHAO418/roxy-desktop-pet@main/docs/images/v250-theme-dark.jpg) |
+| 深夜困倦 · 深夜小声 | 表情与动作（16 种情绪表情 · 30 条动作） |
+| ![深夜模式](https://cdn.jsdelivr.net/gh/LIHAO418/roxy-desktop-pet@main/docs/images/v250-night.jpg) | ![表情与动作](https://cdn.jsdelivr.net/gh/LIHAO418/roxy-desktop-pet@main/docs/images/v250-expressions.jpg) |
+| 洛琪希主题右键菜单（显示层级 / 四主题 / 任务栏） | Agent 助手（L0/L1/L2 · 8 个白名单工具） |
+| ![右键菜单](https://cdn.jsdelivr.net/gh/LIHAO418/roxy-desktop-pet@main/docs/images/v250-menu.jpg) | ![Agent 助手](https://cdn.jsdelivr.net/gh/LIHAO418/roxy-desktop-pet@main/docs/images/v250-agent.jpg) |
+| ⚙ 配置 · AI 与语音同页（2.5.0 新） | 控制中心 · 视觉动效（5 页签 · 主题四模式） |
+| ![统一配置页](https://cdn.jsdelivr.net/gh/LIHAO418/roxy-desktop-pet@main/docs/images/v250-config.jpg) | ![控制中心-视觉动效](https://cdn.jsdelivr.net/gh/LIHAO418/roxy-desktop-pet@main/docs/images/v250-panel-visual.jpg) |
+| 控制中心 · 陪伴专注 | 控制中心 · 数据调试 |
+| ![控制中心-陪伴专注](https://cdn.jsdelivr.net/gh/LIHAO418/roxy-desktop-pet@main/docs/images/v250-panel-companion.jpg) | ![控制中心-数据调试](https://cdn.jsdelivr.net/gh/LIHAO418/roxy-desktop-pet@main/docs/images/v250-panel-data.jpg) |
 | 首启协议门 | 接线引导 · AI 大脑 |
-| ![首启协议门](https://cdn.jsdelivr.net/gh/LIHAO418/roxy-desktop-pet@main/docs/images/consent.jpg) | ![引导-AI](https://cdn.jsdelivr.net/gh/LIHAO418/roxy-desktop-pet@main/docs/images/guide-ai.jpg) |
+| ![首启协议门](https://cdn.jsdelivr.net/gh/LIHAO418/roxy-desktop-pet@main/docs/images/v250-consent.jpg) | ![引导-AI](https://cdn.jsdelivr.net/gh/LIHAO418/roxy-desktop-pet@main/docs/images/v250-guide-ai.jpg) |
 | 接线引导 · 声音 | 接线引导 · Agent 助手 |
-| ![引导-声音](https://cdn.jsdelivr.net/gh/LIHAO418/roxy-desktop-pet@main/docs/images/guide-voice.jpg) | ![引导-Agent](https://cdn.jsdelivr.net/gh/LIHAO418/roxy-desktop-pet@main/docs/images/guide-agent.jpg) |
+| ![引导-声音](https://cdn.jsdelivr.net/gh/LIHAO418/roxy-desktop-pet@main/docs/images/v250-guide-voice.jpg) | ![引导-Agent](https://cdn.jsdelivr.net/gh/LIHAO418/roxy-desktop-pet@main/docs/images/v250-guide-agent.jpg) |
 
 ---
 
