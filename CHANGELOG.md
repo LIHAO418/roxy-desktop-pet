@@ -1,6 +1,29 @@
 # 更新记录（CHANGELOG）
 
-> 本仓库记录洛琪希 AI 桌宠 · **桌面应用版** 的公开发行版本。版本号规则：发行版 `2.4.0-release.1` / 桌面端 `2.4.0-desktop.1`。
+> 本仓库记录洛琪希 AI 桌宠 · **桌面应用版** 的公开发行版本。版本号规则：发行版 `2.4.1-release.1` / 桌面端 `2.4.1-desktop.1`。
+
+---
+
+## v2.4.1 · 2026-12-19
+
+### 亮点
+
+- **AI 设置文案更直白**：发行版 AI 面板去掉「本地免费模型（发行版已移除）」等说明，改为 OpenAI 兼容接口填写指引（在线 DeepSeek：`https://api.deepseek.com/v1` / `deepseek-chat` / API Key；本地 Ollama：`http://127.0.0.1:11434/v1` / `qwen3:4b` / Key 留空）；`roxy-release.js` 的 503 报错、欢迎卡片与日志文案同步改为「还没有配置 AI 接口」。
+- **语音面板布局修复**：`#ext-tts-fields` 改为 `display: contents` 参与两列 `.grid` 网格，外部 TTS 4 个字段与语速 / 音量滑块对齐；无头 Edge 实测标签右边缘 653px、输入框左边缘 667px、滑块宽 396px。
+- **人物点击 / 穿透优化**：命中矩形外扩 15% → 20%，`#mesh-stage` 画布兜底；光标进入角色 / 按钮立即接管鼠标，兜底轮询 280ms → 100ms，失焦后按光标位置同步。
+- **显示层级**：桌面右键菜单与托盘菜单新增三档单选项 —— 全屏也能看到（`screen-saver`）/ 无边框窗口也能看到（`floating`）/ 只在桌面能见到（不置顶）；`displayLayer` 写入 `settings.json`。
+- **任务栏显示图标**：新增 `showInTaskbar` 开关并默认显示（`skipTaskbar: !showInTaskbar`），切换后实时生效并持久化。
+- **主题四模式**：🕒 按时间（06:30–18:30 明亮）/ ☀️ 明亮 / 🌙 夜间 / 🖥️ 跟随 Windows（监听 `prefers-color-scheme` 实时切换）；控制中心视觉页与桌面右键菜单均可切换，`system/light/dark/auto` 实测生效并持久化。
+- **版本统一到 2.4.1**：发行版 `2.4.1-release.1` / 桌面端 `2.4.1-desktop.1` / 协议版本 `2026-12-18.4`。完整包含 2.4.0 的全部内容。
+
+### 校验信息
+
+| 附件 | 大小 | SHA-256 |
+| --- | --- | --- |
+| `RoxyDesktopPet-2.4.1-Setup-x64.exe`（安装版） | 167,171,837 B（约 159.4 MB） | `a6cd7ebecdcb75925e1570b856b33274da205add9c330b64d11833513b90e6ce` |
+| `RoxyDesktopPet-2.4.1-Portable-x64.exe`（免安装版） | 150,515,405 B（约 143.6 MB） | `8b3d3c9e7bdc727692b1d220c1550047b513b8805d6e7084b9a70488bd07ec83` |
+
+> 2.4.1 基于 2.4.0 修正包（已补回 4 个视觉脚本）构建：安装版解压检查目录 950 个文件（450.72 MB），`resources/web` 与发行版 `web/` 100 个文件逐一 SHA-256 一致（missing=0 diff=0）；`RoxyCamera` / `RoxyRecognize` / `RoxyVision` 与 30 条动作库完整；Electron 真实冒烟 `Runtime.exceptionThrown = 0`、无控制台错误。上一版 2.4.0 仍保留在 Releases 历史中。
 
 ---
 
