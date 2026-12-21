@@ -4,9 +4,19 @@
 
 ---
 
-## v2.5.0 · 2026-12-20
+## v2.5.0 · 2026-12-20（2026-12-21 修复并重打）
 
-### 亮点
+### 12-21 更新（修复与 DeepRelay 中转站联动）
+
+- **触控失灵根治**：`src/main.js` 的 100ms `syncInteractiveAtCursor()` 对 `screen.getCursorScreenPoint()`（Electron 45 在 Windows 已返回 DIP）又调用了一次 `screenToDipPoint()`，在 125% 等缩放下命中区域缩成约 0.8 倍并被轮询误切穿透；去掉二次换算后点击与悬停恢复正常。
+- **面板模式：打开面板不再挡住浏览器**：检测到 `.overlay:not(.hidden)` 打开时 `setPanelMode(true)` 临时 `setAlwaysOnTop(false)` + `setSkipTaskbar(false)`；面板期间只有 `.panel` 卡片矩形内接管鼠标、卡片外穿透；桌面版 CSS 去掉 overlay 遮罩背景 / 模糊；新增提示条 `#roxy-panel-tip`「面板已临时取消置顶 · 点卡片外可直接操作浏览器/桌面 · 点任务栏图标回到面板」；打开面板时 `win.show()` + `win.focus()`；配置面板新增「复制授权码」按钮 `#roxy-copy-code`；关闭后按用户显示层级 / 任务栏设置恢复。
+- **配置界面重做（紫调液态玻璃）**：面板改为 860px 居中悬浮玻璃卡（主色 `#7C6CFF` / `#B6A9FF`，毛玻璃 blur 18–30px、高光描边、紫色渐变主按钮）；结构改为「1 · AI 大脑」在上、「2 · 声音与语音」在下；AI 卡先选「🌐 在线 API」/「🔗 DeepRelay 中转站」（调试完整版另有本地模型）；DeepRelay 模式不显示手填接口地址 / 模型，直接嵌入账号与桌宠专用 Key、模型档位、700K 上下文与自动压缩、用量 / 费用、低余额提醒、TTS 说明；新增 `web/css/config-glass.css`、`web/js/config-glass.js`。
+- **修复设备码授权码框不显示**：`renderLogin()` 只设 `box.style.display='block'` 没有移除 `class="hidden"`（`.hidden{display:none!important}` 永久隐藏 `#drp-device-box`），改为 `box.classList.toggle('hidden', !show)`；真实走通「填站点 → 设备码登录 → 6 位授权码 → 授权成功 → 面板显示已授权 / 余额 / 专用 Key」。
+- **修复托盘 / 右键「AI 设置」打不开**：`page-adapter.js` 的 `openPanel('ai' | 'voice' | 'config')` 映射到 `btn-config`；`roxy-release.js` 的 release-chip 与欢迎卡同样回落 `btn-config`；高配档位动态适配（无 pro 时用 `deepseek-v4.1-flash-1214`）；流式 / 手机版缺费用响应头时从 `/api/pet/logs` 补记本次 / 会话费用与请求次数；`deeprelay-pet.js` 的 `wrapVoiceBridge()` 对冻结的 `RoxyReleaseBridge.voiceTts` 做 `Object.isExtensible` 兜底。
+- **DeepRelay 中转站联动（测试版 · 暂不上架、不公开注册）**：配置探测 / 快捷填入 / 模型拉取 + 设备码登录与本机回调登录、自动创建或选择桌宠专用 Key、一键填入 AI 接口；余额 / 低余额阈值 / 每日预算；请求自动带 `X-Relay-Channel: pet` 与 `X-Relay-Profile`；省钱 / 标准 / 高配三档；700K tokens 上限、约 80% 自动压缩摘要、50% / 75% / 90% 提示、手动「立即整理记忆」；LLM 与 TTS 费用分开统计，本地 GPT-SoVITS / 系统 TTS 不消耗中转站额度；402 / 403 / 429 / 5xx 角色化报错。内测名额 10 位、每位 ¥3 免费额度。
+- **同步手机版**：工具栏新增「🔗 中转站」入口（独立 DeepRelay 联动弹窗，紫调液态玻璃），手机版版本提升为 `2.5.0-mobile.1`，在独立仓库 `roxy-mobile-demo` 发布。
+
+### 亮点（12-20 初版）
 
 - **「⚙ 配置」统一配置页**：原来独立的「🤖 AI」与「🔊 声音」面板合并为 `#panel-config` 单页（上半段「🔊 声音」、下半段「🤖 AI 大脑」），工具栏只保留一个 `⚙ 配置` 按钮；`openPanel` 把 `ai` / `voice` / `config` 统一映射到配置页，右键菜单与托盘的「AI 设置」「声音设置」入口也打开同一页。
 - **「更多」页签精简为 5 个**：控制中心（`✨ 更多`）移除与配置页重复的「记忆人格」「语音路由」页签，保留 🎨 视觉动效 / 💛 陪伴专注 / 🛠️ 服务权限 / 📦 数据调试 / 📜 协议与声明。
@@ -18,10 +28,10 @@
 
 | 附件 | 大小 | SHA-256 |
 | --- | --- | --- |
-| `RoxyDesktopPet-2.5.0-Setup-x64.exe`（安装版） | 167,089,145 B（约 159.3 MB） | `b806bfdf80cc560736ad7e636c92c771d7c2d0f50546858147c2150362d42986` |
-| `RoxyDesktopPet-2.5.0-Portable-x64.exe`（免安装版） | 150,466,815 B（约 143.5 MB） | `a74238ea47ce9ea57281da424b412c1276597f03e130e4c5405cf87d1badf058` |
+| `RoxyDesktopPet-2.5.0-Setup-x64.exe`（安装版） | 167,244,643 B（约 159.5 MB） | `fbefc6c4f8b517811746685ad7770c9ffdab05dc49ad2e726ea6484e02c6d1f6` |
+| `RoxyDesktopPet-2.5.0-Portable-x64.exe`（免安装版） | 150,569,482 B（约 143.6 MB） | `ce5316cda2c887617a73743b3212d849922154b3a38e5bbe6d6971ed0548187d` |
 
-> 2.5.0 由打包后的 `dist/win-unpacked` 自检：协议门正常、安全桥版本输出 `2.5.0-desktop.1`、界面版本 `2.5.0-release.1`、配置页可同时看到声音与 AI 两段、无 console error；`resources/web` 与工程 `web/` 58 个前端文件（html / js / css / json）逐一 SHA-256 一致（missing=0 diff=0）。安装包未签名（无代码签名证书，首次运行可能有 SmartScreen 提示），未执行实际覆盖安装测试。上一版 2.4.1 仍保留在 Releases 历史中。
+> 2.5.0（12-20 初版）由打包后的 `dist/win-unpacked` 自检通过；**12-21 修复触控失灵、面板置顶、配置界面紫调液态玻璃与设备码授权码框后已重新打包**，以上校验值为 12-21 最终包（安装版 LastWrite 2026-12-21 14:00，免安装版 14:03）。安装包未签名（无代码签名证书，首次运行可能有 SmartScreen 提示）。上一版 2.4.1 仍保留在 Releases 历史中。
 
 ---
 
